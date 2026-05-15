@@ -30,7 +30,7 @@ The system takes the following parameters into consideration:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/tirthhirpara99/Crop_Recommendation_System.git
+git clone https://github.com/TirthHirpara576/Crop_Recommendation_System.git
 cd Crop_Recommendation_System
 ```
 
